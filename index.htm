@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        h4 {
+            color: rgb(0, 100, 0);
+        }
+
+        h1 {
+            color: rgb(0, 100, 0);
+        }
+
+        button {
+            background-color: rgb(0, 100, 0);
+            color: white;
+            border-radius: 7px;
+            width: 150px;
+            height: 40px;
+            border: none;
+            font-weight: bold;
+        }
+
+        .bir {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .bir img {
+            width: 700px;
+            border-radius: 10px;
+        }
+
+        .eki {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            width: 1000px;
+            height: 150px;
+            /* background-color: aqua; */
+            gap: 20px;
+            padding: 10px;
+            margin-left: 400px;
+        }
+
+        h2 {
+            color: rgb(0, 100, 0);
+            text-align: center;
+        }
+
+        .ush {
+            display: flex;
+            gap: 60px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h3 {
+            color: rgb(0, 100, 0);
+        }
+
+        p {
+            color: gray;
+        }
+
+        .right img {
+            width: 600px;
+            border-radius: 10px;
+        }
+
+        .tort {
+            width: 1000px;
+            height: 300px;
+            background-color: rgb(226, 226, 226);
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-left: 250px;
+            margin-top: 30px;
+        }
+
+        .btn-Burger {
+            display: none;
+        }
+
+
+
+        @media screen and (max-width: 500px) {
+            .btn-Burger {
+                display: block;
+                background-color: rgb(179, 179, 179);
+                width: 25px;
+                height: 25px;
+            }
+
+            nav {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+
+            .hdbtn {
+                display: none;
+            }
+
+            .bir {
+                text-align: left;
+                display: flex;
+                flex-direction: column;
+                justify-content: start;
+                align-items: start;
+                gap: 20px;
+            }
+
+            .bir img {
+                width: 400px;
+                border-radius: 10px;
+            }
+
+            .ush {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                justify-content: start;
+                align-items: start;
+            }
+
+            .right img {
+                width: 400px;
+                border-radius: 10px;
+            }
+
+            .tort {
+                width: 400px;
+                height: 300px;
+                background-color: rgb(226, 226, 226);
+                border-radius: 10px;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                margin-left: 0px;
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+<header>
+    <h4>Healthy Recipe Finder</h4>
+
+    <nav>
+        <ul class="nav-link">
+            <a href="#">Home</a>
+            <div class="link-drondown hidden">
+                <li>Home extensions</li>
+                <li>Home extensions</li>
+                <li>Home extensions</li>
+            </div>
+        </ul>
+        <ul class="nav-link">
+            <a href="#">About</a>
+            <div class="link-drondown hidden">
+                <li>Home extensions</li>
+                <li>Home extensions</li>
+                <li>Home extensions</li>
+            </div>
+        </ul>
+        <ul class="nav-link">
+            <a href="#">Recipes</a>
+            <div class="link-drondown hidden">
+                <li>Home extensions</li>
+                <li>Home extensions</li>
+                <li>Home extensions</li>
+            </div>
+        </ul>
+    </nav>
+    <button class="hdbtn">Browse recipes</button>
+
+    <button class="btn-Burger">
+        <img src="menu.png">
+    </button>
+</header>
+
+<body>
+    <div class="bir">
+        <h1>Healthy meals, zero fuss</h1>
+        <p>Discover eight quick, whole-food recipes that you can cook tonight -<br> no processed junk, no guesswork</p>
+        <button>Start exploring</button>
+        <img src="chef.jpg">
+    </div>
+    <h2>What you'll get</h2>
+    <div class="eki">
+        <div class="box1">
+            <h3>Whole-food recipes</h3>
+            <p>Each dish uses everyday, unprocessed ingredients.</p>
+        </div>
+        <div class="box2">
+            <h3>Whole-food recipes</h3>
+            <p>Each dish uses everyday, unprocessed ingredients.</p>
+        </div>
+        <div class="box3">
+            <h3>Whole-food recipes</h3>
+            <p>Each dish uses everyday, unprocessed ingredients.</p>
+        </div>
+    </div>
+
+    <div class="ush">
+        <div class="left">
+            <h3>Built for real life</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Reprehenderit eius unde, earum mollitia
+                ab,<br>
+                ipsam hic cum debitis perferendis impedit officiis<br> quidem quia odit. Laborum sequi deserunt<br>
+                necessitatibus cu;piditate eaque?</p>
+        </div>
+        <div class="right">
+            <img src="cook.jpg">
+        </div>
+    </div>
+
+    <div class="tort">
+        <h2>Ready to cook smarter?</h2>
+        <p>Hit the button, pick a recipe, and get dinner on the table-fast.</p>
+        <button>Browse recipes</button>
+    </div>
+</body>
+<script>
+    const navLinks = document.querySelectorAll(".nav-link");
+    navLinks.forEach((currentLink) => {
+        const btn = currentLink.querySelector("a");
+        btn.addEventListener("click", function () {
+            currentLink
+                .querySelector(".link-dropdown")
+                .classList.toggle("hidden")
+        });
+    });
+</script>
+
+</html>
